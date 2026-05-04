@@ -1,12 +1,178 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Super Mario Galaxy</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Super Mario Galaxy Movie</title>
+    <link rel="stylesheet" href="./src/style/style.css" />
 </head>
+
 <body>
 
-    <script type="module" src="/src/main.js"></script>
+    <!---------------------------------- HERO SECTION ---------------------------------------->
+    <header id="hero">
+        <div class="logo-nav-wrapper">
+            <div class="hero-logo">
+                <p class="hero-subtitle">A film by Nintendo &amp; Illumination</p>
+                <img src="./assets/img/super-mario-logo.avif" alt="The Super Mario Galaxy Movie Title" />
+            </div>
+            <nav id="main-nav">
+                <ul>
+                    <li><a href="#about">About Movie</a></li>
+                    <li><a href="#cast">Cast</a></li>
+                    <li><a href="#tickets">Win Tickets</a></li>
+                    <li><a href="#release">Release Date</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="right-hero">
+            <img src="./assets/img/SM-top-overlay.avif" alt="The Super Mario Galaxy Movie Poster" />
+        </div>
+    </header>
+
+    <!---------------------------------- MAIN CONTENT ---------------------------------------->
+    <main>
+
+        <!---------------------------------- ABOUT MOVIE SECTION ---------------------------------------->
+        <section id="about">
+            <h2 class="section-title">About Movie</h2>
+
+            <div class="video-wrapper">
+                <iframe src="https://www.youtube.com/" title="The Super Mario Galaxy Movie Trailer"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="about-text">
+                <p>
+                    Mario and Luigi, the twin plumbers, apply their "let's-a-go" attitude
+                    to solve everyday problems all over their new home of the Mushroom Kingdom.
+                </p>
+                <p>
+                    As they support Princess Peach, and work to reform a miniaturized
+                    imprisoned Bowser, they meet a new companion—Yoshi. Princess Peach's
+                    birthday party sparks a galactic adventure, sending the brothers into
+                    space to stop Bowser Jr.'s wicked ambitions and save Rosalina.
+                </p>
+            </div>
+        </section>
+
+        <!---------------------------------- CAST SECTION ---------------------------------------->
+        <section id="cast">
+            <h2 class="section-title">Cast</h2>
+
+            <div class="cast-wrapper">
+
+                <div class="cast-member">
+                    <h3>Mario</h3>
+                    <img src="./assets/img/SM-solo-card.avif" alt="Flying Mario" />
+                </div>
+
+                <div class="cast-member">
+                    <h3>Princess Peach</h3>
+                    <img src="./assets/img/peach-solo-card.avif" alt="Princess Peach Falling" />
+                </div>
+
+                <div class="cast-member">
+                    <h3>Luigi</h3>
+                    <img src="./assets/img/luigi-solo-card.avif" alt="Luigi Falling" />
+                </div>
+
+            </div>
+        </section>
+
+        <!---------------------------------- WIN TICKETS SECTION ---------------------------------------->
+        <section id="tickets">
+            <h2 class="section-title">Win Tickets</h2>
+
+            <p class="tickets-description">
+                Enter your information for a chance to win tickets to
+                "The Super Mario Galaxy 'The Movie'" in your area!
+            </p>
+
+            <div class="tickets-form-wrapper">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="example@super.com" />
+                </div>
+
+                <div class="form-group">
+                    <label for="country">Country</label>
+                    <input type="text" id="country" placeholder="e.g. United States" />
+                </div>
+
+                <div class="form-group">
+                    <label for="city">City</label>
+                    <input type="text" id="city" placeholder="e.g. New York" />
+                </div>
+
+                <div class="form-group form-checkbox">
+                    <input type="checkbox" id="terms" />
+                    <label for="terms">I agree to terms and conditions</label>
+                </div>
+
+                <button class="btn-sweepstakes" type="button">Enter Sweepstakes</button>
+            </div>
+        </section>
+
+        <!---------------------------------- RELEASE DATE SECTION ---------------------------------------->
+        <section id="release">
+            <h2 class="section-title">Release Date</h2>
+
+            <p class="release-description">
+                Click the "ADD DATE" button, to add the premiere date to your personal calendar!
+            </p>
+
+            <div class="release-date-display">
+                <span>4</span>
+                <span>.</span>
+                <span>4</span>
+                <span>.</span>
+                <span>2</span>
+                <span>0</span>
+                <span>2</span>
+                <span>6</span>
+            </div>
+
+            <button class="btn-add-date" type="button">Add Date</button>
+        </section>
+
+    </main>
+
+    <!---------------------------------- FOOTER ---------------------------------------->
+    <footer id="footer">
+        <div class="footer-logo">
+            <img src="./assets/img/Nintendo.svg" alt="Nintendo logo" />
+        </div>
+
+        <div class="footer-links">
+            <div class="footer-col">
+                <h4>Quick Links:</h4>
+                <ul>
+                    <li><a href="#about">About Movie</a></li>
+                    <li><a href="#cast">Cast</a></li>
+                    <li><a href="#tickets">Tickets</a></li>
+                    <li><a href="#release">Release Dates</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Follow us:</h4>
+                <ul>
+                    <li><a href="#">YouTube</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">TikTok</a></li>
+                    <li><a href="#">Facebook</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <p class="footer-copy">© 2026 Nintendo &amp; Illumination. All rights reserved.</p>
+    </footer>
+
+    <script src="src/main.js"></script>
 </body>
+
 </html>
