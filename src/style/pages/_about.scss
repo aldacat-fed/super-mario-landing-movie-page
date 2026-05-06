@@ -8,7 +8,9 @@
   .section-title {
     font-family: "SuperMario256", "Arial Black", sans-serif;
     font-size: 96px;
+    font-weight: 900;
     text-shadow: 0 0 20px white;
+    margin: 20px 0;
   }
   .video-wrapper {
     width: 100%;
@@ -22,6 +24,18 @@
       width: 100%;
       height: 100%;
       border: none;
+    }
+  }
+  .about-text{
+    max-width: 1044px;
+    font-family: "Geologica", Arial, sans-serif;
+    font-size: 32px;
+    font-weight: 300px;
+    font-style: italic;
+    line-height: 35px;
+    text-align: center;
+    p{
+      margin: 20px 0;
     }
   }
 }
