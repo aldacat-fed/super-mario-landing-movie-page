@@ -1,0 +1,138 @@
+// ============================================================
+//  HERO SECTION 
+// ============================================================
+
+@font-face {
+  font-family: "SuperMario256";
+  src: url("../../assets/fonts/SuperMario256.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
+#hero {
+  position: relative;
+  display: flex;
+  align-items: stretch;
+  min-height: 100vh;
+  overflow: hidden;
+}
+
+// ── Left column: logo + nav ──────────────────────────────────
+.logo-nav-wrapper {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 3rem 0 3rem 2vw;
+  flex: 0 0 38%;
+  max-width: 38%;
+}
+
+.hero-logo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+
+  .hero-subtitle {
+    font-family: "Geologica", Arial, sans-serif;
+    font-style: italic;
+    font-weight: 900;
+    font-size: 20px;
+    line-height: 1;
+    letter-spacing: 0;
+    color: transparent;
+    background: linear-gradient(180deg, #BFBFBF 0%, #CCCCCC 50%, #6A6A6A 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    filter: drop-shadow(0 0 31px rgba(255, 255, 255, 0.6));
+    margin: 0 0 0.25rem 0;
+
+    strong {
+      font-family: "Geologica", Arial, sans-serif;
+      font-weight: 900;
+      font-style: italic;
+      font-size: 30px;
+    }
+  }
+
+  img {
+    width: clamp(260px, 32vw, 480px);
+    height: auto;
+    display: block;
+    filter: drop-shadow(0 4px 24px rgba(0, 0, 0, 0.6));
+    clip-path: inset(10% 0% 0% 0%);
+    margin-top: -2rem;
+  }
+}
+
+// ── Navigation ───────────────────────────────────────────────
+#main-nav {
+  ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  li a {
+    display: inline-block;
+    font-family: "SuperMario256", "Arial Black", sans-serif;
+    font-weight: 700;
+    font-size: clamp(1.4rem, 2.8vw, 40px);
+    line-height: 1;
+    letter-spacing: 0;
+    white-space: nowrap;
+    color: #ffffff;
+    text-decoration: underline;
+    text-decoration-style: solid;
+    text-decoration-color: #ffffff;
+    text-underline-offset: 2px;
+    text-transform: uppercase;
+    filter: drop-shadow(0 0 25px rgba(255, 255, 255, 0.8));
+    transition: filter 0.2s ease, transform 0.15s ease;
+    padding: 0.2rem 0;
+
+    &:hover {
+      filter: drop-shadow(0 0 25px rgba(255, 220, 60, 0.9));
+      transform: translateX(6px);
+    }
+  }
+}
+
+// ── Right column: poster/character art ───────────────────────
+.right-hero {
+  position: relative;
+  z-index: 2;
+  flex: 1 1 62%;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-start;
+  margin-left: -6vw;
+
+  img {
+    width: 100%;
+    height: 100vh;
+    object-fit: cover;
+    object-position: center top;
+    display: block;
+
+    -webkit-mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.3) 5%,
+      black 15%
+    );
+    mask-image: linear-gradient(
+      to right,
+      transparent 0%,
+      rgba(0, 0, 0, 0.3) 5%,
+      black 15%
+    );
+  }
+}
