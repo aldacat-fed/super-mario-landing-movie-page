@@ -1,23 +1,75 @@
-#release{
-    display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 2rem;
-      padding: 4rem 0;
+#release {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 4rem 0;
 
-    .section-title {
-        font-family: "SuperMario256", "Arial Black", sans-serif;
-        font-size: 96px;
-        font-weight: 900;
-        text-shadow: 0 0 15px white;
-        margin: 20px 0;
-      }
-      .release-description{
-        font-size: 30px;
-        font-weight: 300;
-        font-style: italic;
-        font-family: "Geologica", sans-serif;
-        max-width: 1000px;
-        text-align: center;
-      }
+  .section-title {
+    font-family: "SuperMario256", "Arial Black", sans-serif;
+    font-size: 96px;
+    font-weight: 900;
+    text-shadow: 0 0 15px white;
+    margin: 20px 0;
+  }
+
+  .release-description {
+    font-size: 30px;
+    font-weight: 300;
+    font-style: italic;
+    font-family: "Geologica", sans-serif;
+    max-width: 1000px;
+    text-align: center;
+  }
+
+  .release-date-display {
+    font-family: "SuperMario256", "Arial Black", sans-serif;
+    font-size: 108px;
+    display: flex;
+    gap: 0px;
+    margin: 3rem 0;
+  }
+
+  .btn-add-date{
+    font-family: "SuperMario256", "Arial Black", sans-serif;
+    font-size: 74px;
+    padding: 2rem 6.5rem;
+    background-color: #E0E0E0;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background-color: #B2B2B2;
+      transform: scale(1.05);
+    }
+    &:active {
+      background-color: #43B047;
+      transform: scale(0.95);
+    }
+  }
+
+  .red-date {
+    color: #FF0000;
+    text-shadow: 0 0 10px #030303;
+    -webkit-text-stroke: 4px #000000;
+  }
+
+  .green-date {
+    color: #2a662a;
+    text-shadow: 0 0 10px #030303;
+    -webkit-text-stroke: 4px #000000;
+  }
+
+  .orange-date {
+    color: #f8b434;
+    text-shadow: 0 0 10px #030303;
+    -webkit-text-stroke: 4px #000000;
+  }
+
+  .blue-date {
+    color: #0084ff;
+    text-shadow: 0 0 10px #030303;
+    -webkit-text-stroke: 4px #000000;
+  }
 }
