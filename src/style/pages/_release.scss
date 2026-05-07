@@ -1,0 +1,23 @@
+#release{
+    display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2rem;
+      padding: 4rem 0;
+
+    .section-title {
+        font-family: "SuperMario256", "Arial Black", sans-serif;
+        font-size: 96px;
+        font-weight: 900;
+        text-shadow: 0 0 15px white;
+        margin: 20px 0;
+      }
+      .release-description{
+        font-size: 30px;
+        font-weight: 300;
+        font-style: italic;
+        font-family: "Geologica", sans-serif;
+        max-width: 1000px;
+        text-align: center;
+      }
+}
