@@ -1,6 +1,7 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/j3SJFt0N)
-
 # Om designen
+
+### Live-länk
+https://medieinstitutet.github.io/fed25d-grafiska-verktyg-cmyk/ 
 
 Vi valde att göra en filmpremiär-sida för The Super Mario Galaxy Movie eftersom temat kändes roligt och kreativt att arbeta med. Det är färgglatt och gav oss därför mycket att jobba med designmässigt.
 
