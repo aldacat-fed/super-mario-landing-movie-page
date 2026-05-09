@@ -1,0 +1,37 @@
+/* The COOKIE BANNER */
+.cookie-overlay {
+    position: fixed;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #e60012; 
+    color: white;
+    padding: 20px 40px;
+    border-radius: 20px;
+    z-index: 10000;
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    gap: 15px;             
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+    border: 2px solid white;
+    width: auto;
+    min-width: 300px;
+}
+
+#accept-cookies {
+    background: white;
+    color: #e60012;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 25px;
+    font-family: 'SuperMario256', sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+#accept-cookies:hover {
+    transform: scale(1.1);
+    background: #ffdc3c;
+}

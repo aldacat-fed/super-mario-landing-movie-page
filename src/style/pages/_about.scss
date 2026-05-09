@@ -8,8 +8,9 @@
   .section-title {
     font-family: "SuperMario256", "Arial Black", sans-serif;
     font-size: 96px;
-    font-weight: 900;
-    text-shadow: 0 0 20px white;
+    font-weight: 700;
+    text-transform: uppercase;
+    filter: drop-shadow(0 0 25px rgba(255, 255, 255, 0.8));
     margin: 20px 0;
   }
   .video-wrapper {

@@ -9,8 +9,6 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Geologica:wght,CRSV@100..900,0&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./src/style/style.css" />
-    
 </head>
 
 <body>
@@ -19,7 +17,8 @@
     <header id="hero">
         <div class="logo-nav-wrapper">
             <div class="hero-logo">
-                <p class="hero-subtitle">A film by <strong>Nintendo &amp; Illumination</strong></p>                <img src="./assets/img/super-mario-logo.avif" alt="The Super Mario Galaxy Movie Title" />
+                <p class="hero-subtitle">A film by <strong>Nintendo &amp; Illumination</strong></p> <img
+                    src="./assets/img/super-mario-logo.avif" alt="The Super Mario Galaxy Movie Title" />
             </div>
             <nav id="main-nav">
                 <ul>
@@ -44,7 +43,7 @@
             <h2 class="section-title">About Movie</h2>
 
             <div class="video-wrapper">
-                <iframe src="https://www.youtube.com/watch?v=LX9kXRRJlPw" title="The Super Mario Galaxy Movie Trailer"
+                <iframe src="https://www.youtube.com/embed/LX9kXRRJlPw" title="The Super Mario Galaxy Movie Trailer"
                     allowfullscreen>
                 </iframe>
             </div>
@@ -71,21 +70,32 @@
 
                 <div class="cast-member">
                     <h3>Mario</h3>
-                    <img src="./assets/img/SM-solo-card.avif" alt="Flying Mario" />
+                    <img src="./assets/img/SM-solo-card.avif" alt="Flying Mario" class="open-modal"
+                        data-character="mario" />
                 </div>
 
                 <div class="cast-member">
                     <h3>Princess Peach</h3>
-                    <img src="./assets/img/peach-solo-card.avif" alt="Princess Peach Falling" />
+                    <img src="./assets/img/peach-solo-card.avif" alt="Princess Peach Falling" class="open-modal"
+                        data-character="peach" />
                 </div>
 
                 <div class="cast-member">
                     <h3>Luigi</h3>
-                    <img src="./assets/img/luigi-solo-card.avif" alt="Luigi Falling" />
+                    <img src="./assets/img/luigi-solo-card.avif" alt="Luigi Falling" class="open-modal"
+                        data-character="luigi" />
                 </div>
 
             </div>
         </section>
+
+        <div id="info-modal" class="modal" style="display:none">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div id="modal-data"></div>
+            </div>
+        </div>
+
 
         <!---------------------------------- WIN TICKETS SECTION ---------------------------------------->
         <section id="tickets">
@@ -99,17 +109,17 @@
             <div class="tickets-form-wrapper">
                 <div class="form-group">
                     <label for="email">Email</label>
-                    <input type="email" id="email" placeholder="example@super.com" />
+                    <input type="email" id="email" placeholder="example@super.com" autocomplete="email" />
                 </div>
 
                 <div class="form-group">
                     <label for="country">Country</label>
-                    <input type="text" id="country" placeholder="e.g. United States" />
+                    <input type="text" id="country" placeholder="e.g. United States" autocomplete="country-name" />
                 </div>
 
                 <div class="form-group">
                     <label for="city">City</label>
-                    <input type="text" id="city" placeholder="e.g. New York" />
+                    <input type="text" id="city" placeholder="e.g. New York" autocomplete="address-level2" />
                 </div>
 
                 <div class="form-group form-checkbox">
@@ -156,8 +166,8 @@
                 <h4>Quick Links:</h4>
                 <ul>
                     <li><a href="#about">About Movie</a></li>
-                    <li><a href="#cast">Cast</a></li>
                     <li><a href="#tickets">Tickets</a></li>
+                    <li><a href="#cast">Cast</a></li>
                     <li><a href="#release">Release Dates</a></li>
                 </ul>
             </div>
@@ -176,7 +186,15 @@
         <p class="footer-copy">© 2026 Nintendo &amp; Illumination. All rights reserved.</p>
     </footer>
 
-    <script src="src/main.js"></script>
+    <script type="module" src="./src/main.js"></script>
+    <script src="src/js/cookies.js"></script>
+    <div id="cookie-banner" class="cookie-overlay">
+        <div class="cookie-content">
+            <p>We use cookies to enhance your Mushroom Kingdom experience. 🍄</p>
+            <button id="accept-cookies">OK!</button>
+        </div>
+    </div>
+
 </body>
 
 </html>
