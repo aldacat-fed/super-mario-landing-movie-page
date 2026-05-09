@@ -12,9 +12,11 @@
     text-transform: uppercase;
     filter: drop-shadow(0 0 25px rgba(255, 255, 255, 0.8));
     margin: 20px 0;
+    text-align: center;
   }
+
   .video-wrapper {
-    width: 100%;
+    width: 80%;
     max-width: 710px;
     aspect-ratio: 16 / 9;
     overflow: hidden;
@@ -27,16 +29,32 @@
       border: none;
     }
   }
-  .about-text{
+
+  .about-text {
     max-width: 1044px;
     font-family: "Geologica", sans-serif;
     font-size: 32px;
-    font-weight: 300px;
+    font-weight: 300;
     font-style: italic;
     line-height: 35px;
     text-align: center;
-    p{
+    width: 85%;
+
+    p {
       margin: 20px 0;
+    }
+  }
+
+  @media (max-width: 800px) {
+    .section-title {
+      font-size: 50px;
+    }
+    .about-text {
+      font-size: 20px;
+    }
+    .video-wrapper {
+      width: 360px;
+      height: 220px;
     }
   }
 }
