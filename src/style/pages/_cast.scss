@@ -49,4 +49,53 @@
   transform: scale(1.05) rotate(2deg);
   filter: drop-shadow(0 15px 25px rgba(255, 255, 255, 0.4));
 }
+
+// ── TABLET ──────────────────────────────────────────────────
+@media (max-width: 1024px) {
+  #cast {
+    padding: 3rem 1rem;
+
+    .section-title {
+      display: none;
+    }
+
+    .cast-member img {
+      width: clamp(150px, 25vw, 220px);
+    }
+
+    .cast-member h3 {
+      font-size: 1.7rem;
+    }
+  }
+}
+
+// ── MOBIL ───────────────────────────────────────────────────
+@media (max-width: 768px) {
+  #cast {
+    padding: 1rem 1rem 3rem;
+
+    .section-title {
+      display: none;
+    }
+
+    .cast-wrapper {
+      gap: 1.5rem;
+    }
+
+    .cast-member img {
+      width: clamp(100px, 28vw, 160px);
+    }
+
+    .cast-member h3 {
+      display: none;
+    }
+  }
+}
+
+.tablet-name { display: none; }
+
+@media (max-width: 1024px) {
+  .desktop-name { display: none; }
+  .tablet-name { display: inline; }
+}
 /* End of Cast Section  */
