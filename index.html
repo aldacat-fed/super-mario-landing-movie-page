@@ -6,8 +6,9 @@
     <link rel="icon" type="image/svg+xml" href="./assets/img/favicon-old-mario.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>The Super Mario Galaxy Movie</title>
-    <link rel="stylesheet" href="./src/style/style.scss" />
-    <link href="https://fonts.googleapis.com/css2?family=Geologica:ital,wght@1,900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Geologica:wght,CRSV@100..900,0&display=swap" rel="stylesheet">
 </head>
 
 <body>
@@ -16,7 +17,8 @@
     <header id="hero">
         <div class="logo-nav-wrapper">
             <div class="hero-logo">
-                <p class="hero-subtitle">A film by <strong>Nintendo &amp; Illumination</strong></p>                <img src="./assets/img/super-mario-logo.avif" alt="The Super Mario Galaxy Movie Title" />
+                <p class="hero-subtitle">A film by <strong>Nintendo &amp; Illumination</strong></p> <img
+                    src="./assets/img/super-mario-logo.avif" alt="The Super Mario Galaxy Movie Title" />
             </div>
             <nav id="main-nav">
                 <ul>
@@ -68,28 +70,31 @@
 
                 <div class="cast-member">
                     <h3>Mario</h3>
-                    <img src="./assets/img/SM-solo-card.avif" alt="Flying Mario" class="open-modal" data-character="mario" />
+                    <img src="./assets/img/SM-solo-card.avif" alt="Flying Mario" class="open-modal"
+                        data-character="mario" />
                 </div>
 
                 <div class="cast-member">
                     <h3>Princess Peach</h3>
-                    <img src="./assets/img/peach-solo-card.avif" alt="Princess Peach Falling" class="open-modal" data-character="peach" />
+                    <img src="./assets/img/peach-solo-card.avif" alt="Princess Peach Falling" class="open-modal"
+                        data-character="peach" />
                 </div>
 
                 <div class="cast-member">
                     <h3>Luigi</h3>
-                    <img src="./assets/img/luigi-solo-card.avif" alt="Luigi Falling" class="open-modal" data-character="luigi" />
+                    <img src="./assets/img/luigi-solo-card.avif" alt="Luigi Falling" class="open-modal"
+                        data-character="luigi" />
                 </div>
 
             </div>
         </section>
 
-        <div id="info-modal" class="modal">
-    <div class="modal-content">
-        <span class="close-modal">&times;</span>
-        <div id="modal-data"></div>
-    </div>
-</div>
+        <div id="info-modal" class="modal" style="display:none">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div id="modal-data"></div>
+            </div>
+        </div>
 
 
         <!---------------------------------- WIN TICKETS SECTION ---------------------------------------->
@@ -184,11 +189,11 @@
     <script type="module" src="./src/main.js"></script>
     <script src="src/js/cookies.js"></script>
     <div id="cookie-banner" class="cookie-overlay">
-    <div class="cookie-content">
-        <p>We use cookies to enhance your Mushroom Kingdom experience. 🍄</p>
-        <button id="accept-cookies">OK!</button>
+        <div class="cookie-content">
+            <p>We use cookies to enhance your Mushroom Kingdom experience. 🍄</p>
+            <button id="accept-cookies">OK!</button>
+        </div>
     </div>
-</div>
 
 </body>
 
