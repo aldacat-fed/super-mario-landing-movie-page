@@ -51,10 +51,21 @@
     }
     .about-text {
       font-size: 20px;
+      line-height: 25px;
     }
     .video-wrapper {
       width: 360px;
       height: 220px;
+    }
+  }
+
+  @media (max-width: 410px){
+    .section-title {
+      font-size: 30px;
+    }
+    .about-text {
+      font-size: 16px;
+      line-height: 20px;
     }
   }
 }
