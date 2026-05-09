@@ -136,3 +136,204 @@
     );
   }
 }
+
+// ============================================================
+//  TABLET — max-width: 1024px
+// ============================================================
+@media (max-width: 1024px) {
+  #main-nav li:nth-child(2) {
+    display: none; // döljer "Characters" länken på tablet
+  }
+
+  #hero {
+    flex-direction: column;
+    min-height: 100svh;
+    position: relative;
+  }
+
+  // ── Karaktärsbilden ────────────────────────────────────────
+  .right-hero {
+    position: absolute; 
+    inset: 0;           
+    z-index: 0;         
+    margin-left: 0;     
+    flex: none;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;          
+      object-position: 75% 10%;   
+      -webkit-mask-image: none;   
+      mask-image: none;
+      transform: scale(1.1); 
+      transform-origin: 75% 10%; 
+    }
+  }
+
+  // ── Mörk overlay ───────────────────────────────────────────
+  #hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 20, 0.35);
+    pointer-events: none;
+    z-index: 1; 
+  }
+
+  // ── Vänster kolumn (logo + nav) ────────────────────────────
+  .logo-nav-wrapper {
+    position: relative;
+    z-index: 2;          
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+    min-height: 100svh;
+    padding: 2rem 2rem 2rem; 
+    align-items: center;
+    justify-content: space-between; 
+    gap: 0;
+  }
+
+  // ── Logo-blocket (subtitle + logobild) ─────────────────────
+  .hero-logo {
+    align-items: center; 
+
+    // Subtitle: "A film by Nintendo & Illumination"
+    .hero-subtitle {
+      font-size: 20px;
+      text-align: center;
+
+      // "Nintendo & Illumination" — bold del
+      strong {
+        font-size: 30px;
+      }
+    }
+
+    // Logobilden (super-mario-logo.avif)
+    img {
+      width: 400px;
+      max-width: 85vw;
+      clip-path: inset(10% 0% 0% 0%); 
+      margin-top: -2rem;              
+    }
+  }
+
+  // ── Navigation ─────────────────────────────────────────────
+  #main-nav {
+    ul {
+      align-items: center; 
+      gap: 0.9rem;         
+    }
+
+    li a {
+      font-size: 38px;
+      padding: 0.5rem 0;
+      text-decoration: underline;
+      text-decoration-color: #ffffff;
+      text-underline-offset: 4px; 
+
+      display: inline-block;
+    }
+  }
+}
+
+// ============================================================
+//  MOBIL — max-width: 768px
+// ============================================================
+@media (max-width: 768px) {
+
+  // Döljer Cast på mobil också
+  #main-nav li:nth-child(2) {
+    display: none;
+  }
+
+  #hero {
+    flex-direction: column;
+    min-height: 100svh;
+    position: relative;
+  }
+
+  // Karaktärsbilden
+  .right-hero {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    margin-left: 0;
+    flex: none;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: 65% 75%; 
+      -webkit-mask-image: none;
+      mask-image: none;
+      transform: scale(1.25);
+      transform-origin: 65% 75%;
+    }
+  }
+
+  // Mörkare overlay på mobil så texten syns bättre
+  #hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 22, 0.5);
+    pointer-events: none;
+    z-index: 1;
+  }
+
+  // Hela kolumnen — subtitle uppe, logo mitten, nav nere
+  .logo-nav-wrapper {
+    position: relative;
+    z-index: 2;
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+    min-height: 100svh;
+    padding: 2.5rem 1.5rem 3rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0;
+  }
+
+  // Logo-blocket
+  .hero-logo {
+    align-items: center;
+
+    .hero-subtitle {
+      font-size: 16px;
+      text-align: center;
+      line-height: 1.3; 
+
+      strong {
+        font-size: 22px;
+      }
+    }
+
+    img {
+      width: 280px;
+      max-width: 75vw;
+      clip-path: inset(10% 0% 0% 0%);
+      margin-top: -1.5rem;
+    }
+  }
+
+  // Nav — centrerad, mindre text på mobil
+  #main-nav {
+    ul {
+      align-items: center;
+      gap: 5rem;
+    }
+
+    li a {
+      font-size: 29px; 
+      padding: 0.3rem 0;
+      display: inline;
+      text-decoration: underline;
+      text-decoration-color: #ffffff;
+      text-underline-offset: 4px;
+    }
+  }
+}

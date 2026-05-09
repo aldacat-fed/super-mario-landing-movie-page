@@ -1,0 +1,207 @@
+#release {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 4rem 0;
+  overflow: hidden; 
+
+  .mario-tablet {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    opacity: 0.30;    
+    z-index: 0;         
+    pointer-events: none;
+  }
+
+  .section-title,
+  .release-description,
+  .release-date-display,
+  .btn-add-date {
+    position: relative;
+    z-index: 1;
+  }
+
+  .section-title {
+    font-family: "SuperMario256", "Arial Black", sans-serif;
+    font-size: 96px;
+    font-weight: 700;
+    letter-spacing: 0;
+    color: #ffffff;
+    text-transform: uppercase;
+    filter: drop-shadow(0 0 25px rgba(255, 255, 255, 0.8));
+    margin: 20px 0;
+    text-align: center;
+  }
+
+  .release-description {
+    font-size: 30px;
+    font-weight: 300;
+    font-style: italic;
+    font-family: "Geologica", sans-serif;
+    max-width: 1000px;
+    text-align: center;
+  }
+
+  .release-date-display {
+    font-family: "SuperMario256", "Arial Black", sans-serif;
+    font-size: 108px;
+    display: flex;
+    gap: 0px;
+    margin: 3rem 0;
+  }
+
+  .btn-add-date {
+    font-family: "SuperMario256", "Arial Black", sans-serif;
+    font-size: 65px;
+    padding: 2rem 4rem;
+    background-color: #E0E0E0;
+    border-radius: 35px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+    &:hover {
+      background-color: #B2B2B2;
+      transform: scale(1.05);
+    }
+
+    &:active {
+      background-color: #43B047;
+      transform: scale(0.95);
+    }
+  }
+
+  .red-date {
+    color: #FF0000;
+    text-shadow: 0 0 10px #030303;
+    -webkit-text-stroke: 4px #000000;
+  }
+
+  .green-date {
+    color: #2a662a;
+    text-shadow: 0 0 10px #030303;
+    -webkit-text-stroke: 4px #000000;
+  }
+
+  .orange-date {
+    color: #f8b434;
+    text-shadow: 0 0 10px #030303;
+    -webkit-text-stroke: 4px #000000;
+  }
+
+  .blue-date {
+    color: #0084ff;
+    text-shadow: 0 0 10px #030303;
+    -webkit-text-stroke: 4px #000000;
+  }
+
+  .release-logo {
+    display: none;
+  }
+
+  @media (max-width: 1024px) {
+    .section-title {
+      font-size: 50px;
+    }
+
+    .release-description {
+      font-size: 20px;
+      width: 80%;
+    }
+
+    .release-date-display {
+      font-size: 50px;
+      margin-top: 2rem;
+      margin-bottom: 0.1rem;
+    }
+
+    .btn-add-date {
+      font-size: 30px;
+      padding: 0.6rem 2rem;
+      border-radius: 10px;
+    }
+
+    .mario-tablet {
+      object-position: 90% 30%;
+      transform: scale(1.9);
+      transform-origin: center center;
+      opacity: 0.20;
+    }
+
+    .release-logo {
+      display: block;
+      position: relative;
+      z-index: 1;
+      width: 320px;
+      opacity: 0.6;
+      margin-top: 4rem;
+    }
+
+    #release::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 20, 0.5); 
+      z-index: 0;
+      pointer-events: none;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .section-title {
+      font-size: 36px;
+    }
+
+    .release-description {
+      font-size: 16px;
+      width: 85%;
+    }
+
+    .release-date-display {
+      font-size: 40px;
+      margin-top: 1.5rem;
+      margin-bottom: 0.1rem;
+    }
+
+    .btn-add-date {
+      font-size: 24px;
+      padding: 0.5rem 1.5rem;
+      border-radius: 8px;
+    }
+
+    .mario-tablet {
+      object-position: 85% 30%;
+      transform: scale(1.9);
+      transform-origin: center center;
+      opacity: 0.20;
+    }
+
+    .release-logo {
+      position: relative;
+      z-index: 1;
+      width: 238px;
+      opacity: 0.6;
+      margin-top: 4rem;
+    }
+
+    #release::after {
+      background: rgba(0, 0, 20, 0.6); 
+    }
+  }
+
+  @media(max-width: 410px){
+    .section-title {
+      font-size: 30px;
+    }
+    .release-description {
+      font-size: 16px;
+      width: 90%;
+    }
+  }
+}
