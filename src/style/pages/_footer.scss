@@ -1,0 +1,67 @@
+/* The Footer */
+#footer {
+  background-color: #e60012; /* red bg */
+  color: #ffffff;
+  padding: 30px 40px; /* minimze the upper filling */
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; /* align items */
+  font-family: 'Geologica', sans-serif;
+  position: relative;
+  min-height: 180px;
+}
+
+/* 1. fix the logo placement */
+.footer-logo {
+  flex: 0 0 auto;
+  margin-top: 10px; 
+}
+
+.footer-logo img {
+  width: 280px; /* logo size */
+  height: auto;
+  display: block;
+}
+
+/* 2. fix the text arrangement (middle columns) */
+.footer-links {
+  display: flex;
+  flex: 1;
+  justify-content: flex-start; /* pushing text */
+  gap: 80px; /* the space (Quick Links , Follow us) */
+  margin-left: 60px; /* logo space */
+}
+
+.footer-col h4 {
+  font-size: 18px;
+  font-weight: 900;
+  margin-bottom: 18px;
+  white-space: nowrap;
+}
+
+.footer-col ul {
+  display: grid;
+  grid-template-columns: auto auto; /* عمودين */
+  column-gap: 40px; /* المسافة بين كلمة Cast و Release Dates */
+  row-gap: 12px;
+  list-style: none;
+}
+
+.footer-col ul li a {
+  color: #ffffff;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  font-size: 15px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.footer-copy {
+  align-self: flex-end; /* moving text to lower corner */
+  text-align: center;
+  font-size: 12px;
+  line-height: 1.4;
+  font-weight: 400;
+  max-width: 250px;
+  margin-bottom: 5px;
+}

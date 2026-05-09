@@ -2,7 +2,7 @@
 dist
 dist-ssr
 *.css.map
-css/styles.css
+src/style/style.css
 
 # Local files
 *.local
