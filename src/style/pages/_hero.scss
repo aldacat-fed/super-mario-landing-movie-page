@@ -136,3 +136,107 @@
     );
   }
 }
+
+// ============================================================
+//  TABLET — max-width: 1024px
+// ============================================================
+@media (max-width: 1024px) {
+  #main-nav li:nth-child(2) {
+    display: none; // döljer "Characters" länken på tablet
+  }
+
+  #hero {
+    flex-direction: column;
+    min-height: 100svh;
+    position: relative;
+  }
+
+  // ── Karaktärsbilden ────────────────────────────────────────
+  // Täcker hela hero-sektionen som bakgrundsbild
+  .right-hero {
+    position: absolute; 
+    inset: 0;           
+    z-index: 0;         
+    margin-left: 0;     
+    flex: none;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;          
+      object-position: 78% top;   
+      -webkit-mask-image: none;   
+      mask-image: none;
+      transform: scale(1.1); 
+      transform-origin: 78% top; // zooma in mer på Mario, justeras horisontellt med samma % som object-position
+    }
+  }
+
+  // ── Mörk overlay ───────────────────────────────────────────
+  // Läggs ovanpå karaktärsbilden så text och logo syns bättre
+  #hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 20, 0.35);
+    pointer-events: none;
+    z-index: 1; // ovanpå bilden men under innehållet
+  }
+
+  // ── Vänster kolumn (logo + nav) ────────────────────────────
+  // Tar hela skärmens höjd — subtitle högst upp, nav längst ner
+  .logo-nav-wrapper {
+    position: relative;
+    z-index: 2;           // ovanpå overlay och bild
+    flex: none;
+    width: 100%;
+    max-width: 100%;
+    min-height: 100svh;
+    padding: 2rem 2rem 2rem; 
+    align-items: center;
+    justify-content: space-between; // subtitle uppe, nav nere, logo i mitten
+    gap: 0;
+  }
+
+  // ── Logo-blocket (subtitle + logobild) ─────────────────────
+  .hero-logo {
+    align-items: center; // centrerar subtitle och logo horisontellt
+
+    // Subtitle: "A film by Nintendo & Illumination"
+    .hero-subtitle {
+      font-size: 20px;
+      text-align: center;
+
+      // "Nintendo & Illumination" — bold del
+      strong {
+        font-size: 30px;
+      }
+    }
+
+    // Logobilden (super-mario-logo.avif)
+    img {
+      width: 400px;
+      max-width: 85vw;
+      clip-path: inset(10% 0% 0% 0%); // klipper bort Nintendo+Illumination-raden längst upp i bilden
+      margin-top: -2rem;               // kompenserar för clip-path så det inte blir för mycket luft
+    }
+  }
+
+  // ── Navigation ─────────────────────────────────────────────
+  #main-nav {
+    ul {
+      align-items: center; // centrerar alla länkarna
+      gap: 0.9rem;         
+    }
+
+    li a {
+      font-size: 38px;
+      padding: 0.5rem 0;
+      text-decoration: underline;
+      text-decoration-color: #ffffff;
+      text-underline-offset: 4px; 
+
+      display: inline-block;
+    }
+  }
+}
