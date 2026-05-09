@@ -6,7 +6,7 @@
     <link rel="icon" type="image/svg+xml" href="./assets/img/favicon-old-mario.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>The Super Mario Galaxy Movie</title>
-    <link rel="stylesheet" href="./src/style/style.css" />
+    <link rel="stylesheet" href="./src/style/style.scss" />
     <link href="https://fonts.googleapis.com/css2?family=Geologica:ital,wght@1,900&display=swap" rel="stylesheet">
 </head>
 
@@ -41,7 +41,7 @@
             <h2 class="section-title">About Movie</h2>
 
             <div class="video-wrapper">
-                <iframe src="https://www.youtube.com/" title="The Super Mario Galaxy Movie Trailer"
+                <iframe src="https://www.youtube.com/watch?v=LX9kXRRJlPw" title="The Super Mario Galaxy Movie Trailer"
                     allowfullscreen>
                 </iframe>
             </div>
@@ -68,21 +68,29 @@
 
                 <div class="cast-member">
                     <h3>Mario</h3>
-                    <img src="./assets/img/SM-solo-card.avif" alt="Flying Mario" />
+                    <img src="./assets/img/SM-solo-card.avif" alt="Flying Mario" class="open-modal" data-character="mario" />
                 </div>
 
                 <div class="cast-member">
                     <h3>Princess Peach</h3>
-                    <img src="./assets/img/peach-solo-card.avif" alt="Princess Peach Falling" />
+                    <img src="./assets/img/peach-solo-card.avif" alt="Princess Peach Falling" class="open-modal" data-character="peach" />
                 </div>
 
                 <div class="cast-member">
                     <h3>Luigi</h3>
-                    <img src="./assets/img/luigi-solo-card.avif" alt="Luigi Falling" />
+                    <img src="./assets/img/luigi-solo-card.avif" alt="Luigi Falling" class="open-modal" data-character="luigi" />
                 </div>
 
             </div>
         </section>
+
+        <div id="info-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div id="modal-data"></div>
+    </div>
+</div>
+
 
         <!---------------------------------- WIN TICKETS SECTION ---------------------------------------->
         <section id="tickets">
@@ -173,7 +181,8 @@
         <p class="footer-copy">© 2026 Nintendo &amp; Illumination. All rights reserved.</p>
     </footer>
 
-    <script src="src/main.js"></script>
+    <script type="module" src="./src/main.js"></script>
+    <script src="src/js/cookies.js"></script>
     <div id="cookie-banner" class="cookie-overlay">
     <div class="cookie-content">
         <p>We use cookies to enhance your Mushroom Kingdom experience. 🍄</p>

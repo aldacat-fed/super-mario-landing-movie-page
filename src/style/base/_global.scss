@@ -1,3 +1,10 @@
+@font-face {
+  font-family: "SuperMario256";
+  src: url("/assets/fonts/SuperMario256.ttf") format("truetype");
+  font-weight: normal;
+  font-style: normal;
+}
+
 *,
 *::before,
 *::after {
@@ -7,6 +14,7 @@
 html,
 body {
   overflow-x: hidden;
+  margin: 0;
 }
 
 body {
@@ -14,14 +22,14 @@ body {
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center;
+  background-attachment: fixed;
   color: white;
   list-style: none;
+
+  font-family: "Geologica", sans-serif;
+  
   a {
     color: white;
+    text-decoration: none;
   }
 }
-main {
-
-}
-
- 
