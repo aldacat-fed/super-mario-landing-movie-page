@@ -139,7 +139,6 @@
 
 // ============================================================
 //  TABLET — max-width: 1024px
-//  Klistra in i slutet av _hero.scss
 // ============================================================
 @media (max-width: 1024px) {
   #main-nav li:nth-child(2) {
@@ -164,18 +163,17 @@
     img {
       width: 100%;
       height: 100%;
-      object-fit: cover;          // fyller hela ytan utan distortion
-      object-position: 78% top;   // justerar horisontellt — öka % för att flytta Mario åt höger, minska för vänster
-      -webkit-mask-image: none;   // tar bort desktop-fade på vänsterkanten
+      object-fit: cover;          
+      object-position: 78% top;   
+      -webkit-mask-image: none;   
       mask-image: none;
       transform: scale(1.1); 
-      transform-origin: 78% top; // zooma in mer på Mario, justera horisontellt med samma % som object-position
+      transform-origin: 78% top; // zooma in mer på Mario, justeras horisontellt med samma % som object-position
     }
   }
 
   // ── Mörk overlay ───────────────────────────────────────────
   // Läggs ovanpå karaktärsbilden så text och logo syns bättre
-  // Justera rgba-alpha (0.25) för mörkare/ljusare overlay
   #hero::before {
     content: "";
     position: absolute;
@@ -194,7 +192,7 @@
     width: 100%;
     max-width: 100%;
     min-height: 100svh;
-    padding: 2rem 2rem 2rem; // top, sides, bottom — justera för mer/mindre luft
+    padding: 2rem 2rem 2rem; 
     align-items: center;
     justify-content: space-between; // subtitle uppe, nav nere, logo i mitten
     gap: 0;
@@ -228,7 +226,7 @@
   #main-nav {
     ul {
       align-items: center; // centrerar alla länkarna
-      gap: 0.9rem;         // mellanrum mellan varje länk — öka för mer luft
+      gap: 0.9rem;         
     }
 
     li a {
@@ -236,7 +234,7 @@
       padding: 0.5rem 0;
       text-decoration: underline;
       text-decoration-color: #ffffff;
-      text-underline-offset: 4px; // ← avstånd mellan text och linje
+      text-underline-offset: 4px; 
 
       display: inline-block;
     }
