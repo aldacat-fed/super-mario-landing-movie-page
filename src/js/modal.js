@@ -32,7 +32,9 @@ export function initModal() {
                     </div>
                 `;
                 modal.style.display = "block";
+                if (window.innerWidth > 768) {
                 document.body.style.overflow = "hidden";
+                }
             }
         });
     });
