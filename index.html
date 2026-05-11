@@ -93,12 +93,13 @@
             </div>
         </section>
 
-        <div id="info-modal" class="modal" style="display: none;"> <div class="modal-content">
-        <span class="close-modal">&times;</span>
-        <div id="modal-data">
+        <div id="info-modal" class="modal" style="display: none;">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div id="modal-data">
+                </div>
             </div>
-    </div>
-</div>
+        </div>
 
 
         <!---------------------------------- WIN TICKETS SECTION ---------------------------------------->
@@ -191,14 +192,22 @@
 
         <p class="footer-copy">© 2026 Nintendo &amp; Illumination. All rights reserved.</p>
     </footer>
-
-    <script type="module" src="./src/main.js"></script>
+    
     <div id="cookie-banner" class="cookie-overlay">
         <div class="cookie-content">
+            <h3>Cookies & privacy</h3>
             <p>We use cookies to enhance your Mushroom Kingdom experience. 🍄</p>
-            <button id="accept-cookies">OK!</button>
+        </div>
+        <div class="cookie-buttons">
+            <button id="accept-cookies">Accept All</button>
+            <button id="reject-cookies">Reject All</button>
+            <button id="customize-cookies">Customize</button>
         </div>
     </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+    <script defer src="./src/js/cookies.js"></script>
 
 </body>
 
