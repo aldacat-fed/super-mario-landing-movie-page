@@ -204,4 +204,26 @@
       width: 90%;
     }
   }
+
+    @keyframes jumpSpin {
+      0% {
+        transform: translateY(0) rotateY(0deg);
+      }
+  
+      50% {
+        transform: translateY(-20px) rotateY(180deg);
+      }
+  
+      100% {
+        transform: translateY(0) rotateY(360deg);
+      }
+    }
+  
+    .release-date-display span {
+      display: inline-block;
+
+      &.animate-jumpspin {
+        animation: jumpSpin 0.7s ease forwards;
+      }
+    }
 }
